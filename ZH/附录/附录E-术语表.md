@@ -1,7 +1,8 @@
 # 附录 E：术语表
 
-> **生成模型**：Claude Opus 4.6 (anthropic/claude-opus-4-6)
+> **生成模型**：Claude Opus 4.6（初稿）/ Claude Opus 5（`v2026.3.9` 校订）
 > **Token 消耗**：输入 ~395k tokens，输出 ~4k tokens（本节）
+> **源码基线**：`v2026.3.9`（`v2026.3.8-170-g665f67726`）
 
 ---
 
